@@ -2,6 +2,18 @@
 
 本项目把高斯模型的加载、渲染和点编辑封装在 C++17 静态库 `osg_3dgs_core` 中。已有 OSG 应用可以直接链接 `osg_3dgs::core`，入口是 [GaussianModel.h](include/osg_3dgs/GaussianModel.h)。`osg_gaussian_draw` 是使用同一接口的 Qt5 测试查看器。
 
+## 渲染效果
+
+<p align="center">
+  <a href="docs/images/truck.png"><img src="docs/images/previews/truck.jpg" width="49%" alt="蓝色卡车侧视图"></a>
+  <a href="docs/images/flowerbed.png"><img src="docs/images/previews/flowerbed.jpg" width="49%" alt="花坛中的花朵与枝叶"></a>
+  <br>
+  <a href="docs/images/butterfly.png"><img src="docs/images/previews/butterfly.jpg" width="49%" alt="彩色蝴蝶展翅特写"></a>
+  <a href="docs/images/city.png"><img src="docs/images/previews/city.jpg" width="49%" alt="海湾、码头与城市建筑俯瞰图"></a>
+</p>
+
+## 支持的格式
+
 | 输入 | 读取方式 | 编辑与导出 |
 | --- | --- | --- |
 | `.ply` | 3DGS PLY，优先 GaussForge，失败后尝试 miniply | 可选点、删除、撤销、另存为 PLY |
